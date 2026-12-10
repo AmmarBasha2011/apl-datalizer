@@ -3,7 +3,7 @@
  "package": "datalizer",
  "version": "1.0.0",
  "title": "مكتبة datalizer للغة APL",
- "description": "مكتبة datalizer للغة APL. كلمات عربية للغة APL تلف حزمة datalizer.",
+ "description": "تنظيف مجموعات البيانات الرقمية وتحضيرها بأسماء عربية: المعالجة المسبقة وفحص المشكلات.",
  "entry": "datalizer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
